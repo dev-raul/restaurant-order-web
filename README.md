@@ -20,6 +20,28 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+### Ambiente de Produção
+
+Para executar o projeto em ambiente de produção usando Docker:
+
+```bash
+# Construir a imagem e iniciar o container
+docker compose up --build
+
+# Para executar em segundo plano
+docker compose up -d --build
+
+# Para parar os containers
+docker compose down
+```
+
+### Estrutura Docker
+
+O projeto inclui os seguintes arquivos para configuração Docker:
+
+- `Dockerfile` - Configuração para ambiente de produção
+- `docker-compose.yml` - Composição para ambiente de produção
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
